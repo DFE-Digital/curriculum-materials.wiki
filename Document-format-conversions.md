@@ -1,5 +1,3 @@
-# Document format conversions
-
 This service will rely on service providers uploading content in yet-to-be-defined
 formats that include word processing files, slide decks and spreadsheets.
 
