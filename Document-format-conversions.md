@@ -32,7 +32,7 @@ soffice --headless --convert-to png sample.odp
 Unfortunately, LibreOffice's headless mode doesn't appear to support an option for looping through slides/tabs/pages and export each sequentially. Thankfully, [ImageMagick](https://imagemagick.org/index.php) does.
 
 This means a two-stage process is required:
-1) Converting the presentation to PDF
+1) Converting the presentation to PDF (see above)
 2) Generating an image per page in the PDF
 
 We can use the `convert` command to batch convert the entire slide deck. Note the `%04d` in the output filename makes ImageMagick pad each number so that it's `4` digits (0000, 0001, etc).
